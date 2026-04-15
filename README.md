@@ -1,15 +1,20 @@
-# Simulador de Fretes
-
-Versão visual ajustada para ficar próxima da estrutura enviada nas imagens:
-- Dashboard
-- Simulador
-- Transportadoras
-- Detalhe da transportadora
-- Detalhe da origem com abas de Generalidades, Rotas, Cotações e Taxas Especiais
-
-## Rodar
-
-```bash
-npm install
-npm run dev
-```
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "useDefineForClassFields": true,
+      "lib": ["ES2020", "DOM", "DOM.Iterable"],
+      "allowJs": false,
+      "skipLibCheck": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "strict": true,
+      "forceConsistentCasingInFileNames": true,
+      "module": "ESNext",
+      "moduleResolution": "Node",
+      "resolveJsonModule": true,
+      "isolatedModules": true,
+      "noEmit": true,
+      "jsx": "react-jsx"
+    },
+    "include": ["src"]
+  }
